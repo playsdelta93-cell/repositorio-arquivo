@@ -12,4 +12,14 @@
 //   url: "arquivos/manual.pdf"
 // }
 
-const files = [];
+const files = [ 
+  {
+    category: "Artigos",
+    name: "artigo-teste.txt",
+    description: "Arquivo de teste do Repositório do Programa Profissional.",
+    type: "TXT",
+    size: "Arquivo de teste",
+    date: "14/08/2026",
+    url: "arquivos/artigos/artigo-teste.txt"
+  }
+];
