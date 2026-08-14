@@ -15,11 +15,11 @@
 const files = [ 
   {
     category: "Artigos",
-    name: "artigo-teste.txt",
-    description: "Arquivo de teste do Repositório do Programa Profissional.",
-    type: "TXT",
-    size: "Arquivo de teste",
+    name: "Tecnologia e Aprendizagem - Novos Tempos, Novos Professores.pdf",
+    description: "Produção do Mestrado Profissional.",
+    type: "PDF",
+    size: "Arquivo PDF",
     date: "14/08/2026",
-    url: "arquivos/artigos/artigo-teste.txt"
+    url: "arquivos/artigos/Tecnologia%20e%20Aprendizagem%20-%20Novos%20Tempos%2C%20Novos%20Professores.pdf"
   }
 ];
