@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arquivos | Programa Profissional</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="nav">
+    <a class="brand" href="index.html"><span class="logo">PP</span><span>Programa <b>Profissional</b></span></a>
+    <a class="nav-link" href="index.html">← Início</a>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">REPOSITÓRIO</span>
+    <h1 id="title">Arquivos</h1>
+    <p>Documentos disponíveis nesta categoria.</p>
+  </div>
+</section>
+<section class="container file-section">
+  <div id="list" class="file-list"></div>
+  <div id="empty" class="empty">
+    <div class="empty-icon">＋</div>
+    <h2>Nenhum arquivo cadastrado ainda</h2>
+    <p>Os documentos desta categoria poderão ser adicionados futuramente.</p>
+  </div>
+</section>
+</main>
+<footer><div class="footer-inner"><span>Programa Profissional</span><a href="index.html">Voltar ao início</a></div></footer>
+<script src="files.js"></script>
+<script>
+const category = new URLSearchParams(location.search).get("categoria") || "Documentos";
+document.getElementById("title").textContent = category;
+const items = files.filter(f => f.category === category);
+if (items.length) {
+  document.getElementById("empty").style.display = "none";
+  items.forEach(f => {
+    document.getElementById("list").innerHTML += `
+      <article class="file-item">
+        <div class="file-type">${f.type}</div>
+        <div class="file-main"><h3>${f.name}</h3><p>${f.description}</p><small>${f.date} · ${f.size}</small></div>
+        <a class="primary-btn small" href="${f.url}" target="_blank" rel="noopener">Abrir arquivo ↗</a>
+      </article>`;
+  });
+}
+</script>
+</body>
+</html>
